@@ -1,0 +1,15 @@
+@naranja: #ff6600;
+@azul: #003399;
+
+.boton-guerrero(@color, @p) {
+    background-color: @color;
+    padding: @p;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    &:hover { background-color: darken(@color, 10%); }
+}
+
+.btn-more { .boton-guerrero(@naranja, 10px 25px); }

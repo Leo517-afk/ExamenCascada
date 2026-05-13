@@ -1,0 +1,33 @@
+.main-footer .social-networks .social-link {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.main-footer {
+  font-family: "Arial", sans-serif;
+  background: #222;
+  color: #fff;
+  padding: 40px;
+  text-align: center;
+  border-top: 4px solid #ff6600;
+}
+.main-footer p {
+  margin-bottom: 15px;
+  color: #ffcc00;
+}
+.main-footer .social-networks {
+  margin-top: 15px;
+}
+.main-footer .social-networks .social-link {
+  color: #ffffff;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.main-footer .social-networks .social-link:hover {
+  color: #ff6600;
+  text-shadow: 0 0 10px rgba(255, 102, 0, 0.8);
+}
+
+/*# sourceMappingURL=style-sass.css.map */

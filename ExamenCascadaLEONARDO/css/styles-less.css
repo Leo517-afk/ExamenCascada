@@ -1,0 +1,12 @@
+.btn-more {
+  background-color: #ff6600;
+  padding: 10px 25px;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn-more:hover {
+  background-color: #cc5200;
+}

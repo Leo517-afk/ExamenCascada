@@ -1,0 +1,44 @@
+// Variables de Dragon Ball
+$fuente-guerrero: 'Arial', sans-serif;
+$azul-capsule: #003399;
+$naranja-goku: #ff6600;
+$amarillo-saiyan: #ffcc00;
+$blanco: #ffffff; // Esta es la que faltaba
+
+// Placeholder para herencia
+%texto-destacado {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.main-footer {
+    font-family: $fuente-guerrero;
+    background: #222;
+    color: #fff;
+    padding: 40px;
+    text-align: center;
+    border-top: 4px solid $naranja-goku;
+
+    p {
+        margin-bottom: 15px;
+        color: $amarillo-saiyan;
+    }
+
+    .social-networks {
+        margin-top: 15px;
+
+        .social-link {
+            @extend %texto-destacado;
+            color: $blanco;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: $naranja-goku;
+                text-shadow: 0 0 10px rgba(255, 102, 0, 0.8);
+            }
+        }
+    }
+}

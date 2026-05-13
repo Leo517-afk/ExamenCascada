@@ -1,0 +1,24 @@
+@celeste-corp: #00aaff;
+@azul-oscuro: #003399;
+
+.tienda-container {
+    padding: 50px;
+    .productos-grid {
+        display: flex;
+        justify-content: center;
+    }
+    .producto-item {
+        border: 2px solid @celeste-corp;
+        padding: 20px;
+        border-radius: 20px;
+        text-align: center;
+        .btn-buy {
+            background-color: @azul-oscuro;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    }
+}
